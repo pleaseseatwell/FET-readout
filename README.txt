@@ -1,0 +1,3 @@
+PICO为控制中心，使用micropython。TIA模块（3300倍反向放大）放大FET的漏出电流，然后TIA的输出端接一个电压反向电路，由负电压变为正电压，输入到ADS1115（A0），RGB-TFT屏幕(ST7735,128*160,GND,UCC,SCL,SDA,RST,DC,CS,BLK,K4,K3,K2,K1)负责输出最终的结果。
+I2C：SDA=GP0,SCL;=GP1
+SPI：SCK=GP10,MOSI=GP11,RST=GP12,DC=GP16,CS=GP17
